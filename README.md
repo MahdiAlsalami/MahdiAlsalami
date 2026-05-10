@@ -94,4 +94,4 @@ If you're building something meaningful and want to work together—or if you ju
 
 ---
 
-*Last updated: 2025*
+*Last updated: 2026*
